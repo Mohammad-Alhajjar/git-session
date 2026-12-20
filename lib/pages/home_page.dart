@@ -5,6 +5,15 @@ class HomePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(body: Center(child: Text("Git Session")));
+    return Scaffold(
+      body: Center(
+        child: Column(
+          children: [
+            Text("Git Session"),
+            ElevatedButton(onPressed: () {}, child: Text("Login")),
+          ],
+        ),
+      ),
+    );
   }
 }
